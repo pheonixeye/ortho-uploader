@@ -1,0 +1,18 @@
+name: ortho_image_uploader
+description: An image uploader backend built with Dart Frog.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  cloudinary: ^1.2.0
+  dart_frog: ^1.0.0
+  dotenv: ^4.2.0
+  shelf_cors_headers: ^0.1.5
+
+dev_dependencies:
+  mocktail: ^1.0.0
+  test: ^1.19.2
+  very_good_analysis: ^5.0.0
